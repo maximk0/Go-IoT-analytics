@@ -1,0 +1,57 @@
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 2000 requests
+Completed 4000 requests
+Completed 6000 requests
+Completed 8000 requests
+Completed 10000 requests
+Completed 12000 requests
+Completed 14000 requests
+Completed 16000 requests
+Completed 18000 requests
+Completed 20000 requests
+Finished 20000 requests
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8080
+
+Document Path:          /ingest
+Document Length:        Variable
+
+Concurrency Level:      20
+Time taken for tests:   10.986 seconds
+Complete requests:      20000
+Failed requests:        0
+Keep-Alive requests:    20000
+Total transferred:      8277788 bytes
+Total body sent:        4560000
+HTML transferred:       5617788 bytes
+Requests per second:    1820.50 [#/sec] (mean)
+Time per request:       10.986 [ms] (mean)
+Time per request:       0.549 [ms] (mean, across all concurrent requests)
+Transfer rate:          735.82 [Kbytes/sec] received
+                        405.34 kb/s sent
+                        1141.17 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     3   11   0.7     11      22
+Waiting:        3   11   0.7     11      22
+Total:          3   11   0.7     11      22
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     11
+  75%     11
+  80%     11
+  90%     11
+  95%     13
+  98%     13
+  99%     13
+ 100%     22 (longest request)

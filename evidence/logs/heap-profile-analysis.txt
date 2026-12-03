@@ -1,0 +1,31 @@
+File: go-iot-analytics
+Type: inuse_space
+Time: 2026-12-03 20:47:21 MSK
+Showing nodes accounting for 4311.70kB, 100% of 4311.70kB total
+      flat  flat%   sum%        cum   cum%
+ 2563.47kB 59.45% 59.45%  2563.47kB 59.45%  runtime.mallocgc
+  708.01kB 16.42% 75.87%   708.01kB 16.42%  simple-service/analytics.NewEngine
+  528.17kB 12.25% 88.12%   528.17kB 12.25%  bufio.NewReaderSize (inline)
+  512.05kB 11.88%   100%   512.05kB 11.88%  github.com/prometheus/client_golang/prometheus.(*goCollector).Describe
+         0     0%   100%   512.05kB 11.88%  github.com/prometheus/client_golang/prometheus.(*Registry).Register.func1
+         0     0%   100%   528.17kB 12.25%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).addIdleConn
+         0     0%   100%   528.17kB 12.25%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).checkMinIdleConns.func1
+         0     0%   100%   528.17kB 12.25%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).dialConn
+         0     0%   100%   528.17kB 12.25%  github.com/redis/go-redis/v9/internal/pool.NewConnWithBufferSize
+         0     0%   100%   528.17kB 12.25%  github.com/redis/go-redis/v9/internal/proto.NewReaderSize (inline)
+         0     0%   100%   708.01kB 16.42%  main.main
+         0     0%   100%     1539kB 35.69%  runtime.allocm
+         0     0%   100%   708.01kB 16.42%  runtime.main
+         0     0%   100%  1024.47kB 23.76%  runtime.malg
+         0     0%   100%     1539kB 35.69%  runtime.mstart
+         0     0%   100%     1539kB 35.69%  runtime.mstart0
+         0     0%   100%     1539kB 35.69%  runtime.mstart1
+         0     0%   100%     1539kB 35.69%  runtime.newm
+         0     0%   100%  2563.47kB 59.45%  runtime.newobject
+         0     0%   100%  1024.47kB 23.76%  runtime.newproc.func1
+         0     0%   100%  1024.47kB 23.76%  runtime.newproc1
+         0     0%   100%     1539kB 35.69%  runtime.resetspinning
+         0     0%   100%     1539kB 35.69%  runtime.schedule
+         0     0%   100%     1539kB 35.69%  runtime.startm
+         0     0%   100%  1024.47kB 23.76%  runtime.systemstack
+         0     0%   100%     1539kB 35.69%  runtime.wakep

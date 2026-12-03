@@ -1,0 +1,6 @@
+iot_errors_total{type="invalid_json"} 1
+iot_errors_total{type="validation"} 1
+iot_http_requests_total{endpoint="/analyze",method="GET",status="200"} 6
+iot_http_requests_total{endpoint="/analyze",method="GET",status="404"} 1
+iot_http_requests_total{endpoint="/ingest",method="POST",status="200"} 52
+iot_http_requests_total{endpoint="/ingest",method="POST",status="400"} 2

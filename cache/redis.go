@@ -122,7 +122,7 @@ func (s *Store) GetAnalysis(
 	return result, err
 }
 
-func (s *Store) Process(
+func (s *Store) processTransaction(
 	ctx context.Context,
 	metric models.Metric,
 	engine *analytics.Engine,

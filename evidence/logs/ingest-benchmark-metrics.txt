@@ -1,0 +1,11 @@
+iot_analyzed_events_total 22692
+iot_anomalies_total 1
+iot_errors_total{type="invalid_json"} 1
+iot_errors_total{type="redis"} 2261
+iot_errors_total{type="validation"} 1
+iot_events_total 22792
+iot_http_requests_total{endpoint="/analyze",method="GET",status="200"} 40006
+iot_http_requests_total{endpoint="/analyze",method="GET",status="404"} 1
+iot_http_requests_total{endpoint="/ingest",method="POST",status="200"} 22792
+iot_http_requests_total{endpoint="/ingest",method="POST",status="400"} 2
+iot_http_requests_total{endpoint="/ingest",method="POST",status="503"} 2261

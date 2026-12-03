@@ -1,0 +1,6 @@
+2026/12/03 23:22:12 Go IoT Analytics Service starting
+2026/12/03 23:22:12 HTTP port: 8080
+2026/12/03 23:22:12 Redis address: localhost:6379
+2026/12/03 23:22:12 Workers: 4, queue size: 4096
+2026/12/03 23:22:12 Window size: 50, threshold: 2.0
+2026/12/03 23:22:12 Cache TTL: 300 seconds

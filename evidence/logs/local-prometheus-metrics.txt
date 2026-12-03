@@ -1,0 +1,7 @@
+iot_analyzed_events_total 2
+iot_anomalies_total 1
+iot_cache_hits_total 3
+iot_cache_misses_total 0
+iot_events_total 52
+iot_http_requests_total{endpoint="/analyze",method="GET",status="200"} 6
+iot_http_requests_total{endpoint="/ingest",method="POST",status="200"} 52
