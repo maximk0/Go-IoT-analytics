@@ -1,0 +1,105 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 616B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.23
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/golang:1.26-alpine
+#3 DONE 2.2s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.23
+#2 DONE 2.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 208B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 25.33kB done
+#5 DONE 0.0s
+
+#6 [stage-1 1/4] FROM docker.io/library/alpine:3.23@sha256:469c9ea410b9215eaee7976ba6c0639039b444be8e5d638f7abbada189971eb2
+#6 resolve docker.io/library/alpine:3.23@sha256:469c9ea410b9215eaee7976ba6c0639039b444be8e5d638f7abbada189971eb2 done
+#6 sha256:0aeae9e5c96856ad8a51ac2a81bf4ce73766c2199992b92fd9302dd7ec7a38de 0B / 4.19MB 0.2s
+#6 sha256:0aeae9e5c96856ad8a51ac2a81bf4ce73766c2199992b92fd9302dd7ec7a38de 2.10MB / 4.19MB 0.5s
+#6 sha256:0aeae9e5c96856ad8a51ac2a81bf4ce73766c2199992b92fd9302dd7ec7a38de 4.19MB / 4.19MB 0.6s done
+#6 extracting sha256:0aeae9e5c96856ad8a51ac2a81bf4ce73766c2199992b92fd9302dd7ec7a38de 0.1s done
+#6 DONE 0.7s
+
+#7 [builder 1/6] FROM docker.io/library/golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#7 resolve docker.io/library/golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab done
+#7 sha256:99b7399f206fd45db739f7b8e63c29d1160b8f1574ebc96d161130b1ed4d710a 124B / 124B 0.2s done
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 4.19MB / 64.31MB 0.8s
+#7 sha256:a78c41665b6816791dd9f26a92b13e850ecc855c335e60f40404dd412f8722d2 0B / 246.93kB 0.6s
+#7 sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9 0B / 4.19MB 0.5s
+#7 sha256:a78c41665b6816791dd9f26a92b13e850ecc855c335e60f40404dd412f8722d2 246.93kB / 246.93kB 1.0s done
+#7 sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9 4.19MB / 4.19MB 1.0s done
+#7 extracting sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9 0.0s done
+#7 extracting sha256:a78c41665b6816791dd9f26a92b13e850ecc855c335e60f40404dd412f8722d2 0.0s done
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 8.39MB / 64.31MB 1.4s
+#7 ...
+
+#8 [stage-1 2/4] RUN apk add --no-cache ca-certificates     && addgroup -S appgroup     && adduser -S appuser -G appgroup
+#8 0.858 (1/1) Installing ca-certificates (20261020-r0)
+#8 0.903 Executing busybox-1.37.0-r30.trigger
+#8 0.905 Executing ca-certificates-20261020-r0.trigger
+#8 0.925 OK: 8743 KiB in 17 packages
+#8 DONE 1.0s
+
+#7 [builder 1/6] FROM docker.io/library/golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#7 ...
+
+#9 [stage-1 3/4] WORKDIR /app
+#9 DONE 0.0s
+
+#7 [builder 1/6] FROM docker.io/library/golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 12.58MB / 64.31MB 1.8s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 18.87MB / 64.31MB 2.3s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 24.12MB / 64.31MB 2.6s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 28.31MB / 64.31MB 2.7s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 36.70MB / 64.31MB 3.0s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 42.99MB / 64.31MB 3.2s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 50.33MB / 64.31MB 3.3s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 56.62MB / 64.31MB 3.5s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 62.91MB / 64.31MB 3.6s
+#7 sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 64.31MB / 64.31MB 3.7s done
+#7 extracting sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830
+#7 extracting sha256:1514190aeb5e21dad803afaccc1bdbe153c525b2ab471d788f6c40253acc5830 1.0s done
+#7 DONE 4.8s
+
+#7 [builder 1/6] FROM docker.io/library/golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#7 extracting sha256:99b7399f206fd45db739f7b8e63c29d1160b8f1574ebc96d161130b1ed4d710a done
+#7 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#7 DONE 4.8s
+
+#10 [builder 2/6] WORKDIR /app
+#10 DONE 0.4s
+
+#11 [builder 3/6] COPY go.mod go.sum ./
+#11 DONE 0.0s
+
+#12 [builder 4/6] RUN go mod download
+#12 DONE 1.4s
+
+#13 [builder 5/6] COPY . .
+#13 DONE 0.0s
+
+#14 [builder 6/6] RUN CGO_ENABLED=0 GOOS=linux     go build     -trimpath     -ldflags="-s -w"     -o /go-iot-analytics .
+#14 DONE 9.6s
+
+#15 [stage-1 4/4] COPY --from=builder /go-iot-analytics /app/go-iot-analytics
+#15 DONE 0.0s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 0.2s done
+#16 exporting manifest sha256:6840269f17ba4ac0ae97f3a5f3ca58b9e5893679176293ed271816e90cde1e36 done
+#16 exporting config sha256:bec726389cb07303386e604691e997a07b102e93da4945f204597e9190a77fef done
+#16 exporting attestation manifest sha256:f62891645360be70b8858865d3e6b48bf6d3a48b5659f98611b3144dfe116983 done
+#16 exporting manifest list sha256:ae46205837f37075599a0d8fdf9eb30abe941d3a735827e490101ced75cd6d0c done
+#16 naming to docker.io/library/go-iot-analytics:1.0.0 done
+#16 unpacking to docker.io/library/go-iot-analytics:1.0.0 0.1s done
+#16 DONE 0.3s
