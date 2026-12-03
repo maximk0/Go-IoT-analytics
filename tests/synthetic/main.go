@@ -97,12 +97,12 @@ func main() {
 
 			if !isAnomaly {
 				cpuError := relativeError(
-					result.CPU.Mean,
+					result.CPU.Forecast,
 					metric.CPU,
 				)
 
 				rpsError := relativeError(
-					result.RPS.Mean,
+					result.RPS.Forecast,
 					metric.RPS,
 				)
 

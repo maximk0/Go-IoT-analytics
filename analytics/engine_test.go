@@ -188,3 +188,42 @@ func TestConcurrentProcessing(t *testing.T) {
 
 	wg.Wait()
 }
+
+func TestRobustForecast(t *testing.T) {
+	history := testHistory()
+
+	history[0].CPU = 95
+	history[0].RPS = 2500
+
+	result := Analyze(
+		history,
+		models.Metric{
+			CPU: 42,
+			RPS: 520,
+		},
+	)
+
+	rawError := math.Abs(
+		result.RPS.Mean - 520,
+	)
+
+	forecastError := math.Abs(
+		result.RPS.Forecast - 520,
+	)
+
+	if forecastError >= rawError {
+		t.Fatal(
+			"filtered forecast did not improve",
+		)
+	}
+
+	t.Logf(
+		"Raw average: %.2f",
+		result.RPS.Mean,
+	)
+
+	t.Logf(
+		"Filtered forecast: %.2f",
+		result.RPS.Forecast,
+	)
+}

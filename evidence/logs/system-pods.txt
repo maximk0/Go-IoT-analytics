@@ -1,0 +1,10 @@
+NAMESPACE     NAME                               READY   STATUS    RESTARTS   AGE
+kube-system   coredns-559f6c778d-jjrzn           1/1     Running   0          3m46s
+kube-system   etcd-minikube                      1/1     Running   0          3m54s
+kube-system   kindnet-6mpv7                      1/1     Running   0          3m46s
+kube-system   kube-apiserver-minikube            1/1     Running   0          3m53s
+kube-system   kube-controller-manager-minikube   1/1     Running   0          3m53s
+kube-system   kube-proxy-2778b                   1/1     Running   0          3m46s
+kube-system   kube-scheduler-minikube            1/1     Running   0          3m53s
+kube-system   metrics-server-768f9f6999-dldnw    1/1     Running   0          94s
+kube-system   storage-provisioner                1/1     Running   0          3m51s

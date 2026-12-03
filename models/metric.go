@@ -10,10 +10,11 @@ type Metric struct {
 }
 
 type Statistics struct {
-	Mean    float64 `json:"mean"`
-	StdDev  float64 `json:"stddev"`
-	ZScore  float64 `json:"z_score"`
-	Anomaly bool    `json:"anomaly"`
+	Mean     float64 `json:"mean"`
+	Forecast float64 `json:"forecast"`
+	StdDev   float64 `json:"stddev"`
+	ZScore   float64 `json:"z_score"`
+	Anomaly  bool    `json:"anomaly"`
 }
 
 type Analysis struct {

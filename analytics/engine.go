@@ -18,7 +18,8 @@ func calculate(
 
 	if len(values) == 0 {
 		return models.Statistics{
-			Mean: current,
+			Mean:     current,
+			Forecast: current,
 		}
 	}
 
@@ -51,10 +52,30 @@ func calculate(
 		)
 	}
 
+	var filteredSum float64
+	var filteredCount int
+
+	for _, value := range values {
+		if math.Abs(value-mean) <=
+			Threshold*stddev {
+
+			filteredSum += value
+			filteredCount++
+		}
+	}
+
+	forecast := mean
+
+	if filteredCount > 0 {
+		forecast = filteredSum /
+			float64(filteredCount)
+	}
+
 	return models.Statistics{
-		Mean:   mean,
-		StdDev: stddev,
-		ZScore: zscore,
+		Mean:     mean,
+		Forecast: forecast,
+		StdDev:   stddev,
+		ZScore:   zscore,
 		Anomaly: len(values) >= WindowSize &&
 			math.Abs(zscore) > Threshold,
 	}

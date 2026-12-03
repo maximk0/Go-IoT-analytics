@@ -1,0 +1,18 @@
+=== RUN   TestRollingAverage
+--- PASS: TestRollingAverage (0.00s)
+=== RUN   TestNormalMetric
+--- PASS: TestNormalMetric (0.00s)
+=== RUN   TestAnomalyDetection
+--- PASS: TestAnomalyDetection (0.00s)
+=== RUN   TestSlidingWindow
+--- PASS: TestSlidingWindow (0.00s)
+=== RUN   TestColdStart
+--- PASS: TestColdStart (0.00s)
+=== RUN   TestZeroVariance
+--- PASS: TestZeroVariance (0.00s)
+=== RUN   TestWorkerPool
+--- PASS: TestWorkerPool (0.00s)
+=== RUN   TestConcurrentProcessing
+--- PASS: TestConcurrentProcessing (0.00s)
+PASS
+ok  	simple-service/analytics	0.293s
