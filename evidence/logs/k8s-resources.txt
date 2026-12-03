@@ -1,0 +1,18 @@
+NAME                               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/go-iot-analytics   2/2     2            2           7m14s
+
+NAME                                READY   AGE
+statefulset.apps/iot-redis-master   1/1     15m
+
+NAME                                   READY   STATUS    RESTARTS   AGE
+pod/go-iot-analytics-68f4d4779-76r7g   1/1     Running   0          7m14s
+pod/go-iot-analytics-68f4d4779-8ssbn   1/1     Running   0          7m14s
+pod/iot-redis-master-0                 1/1     Running   0          15m
+
+NAME                         TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/go-iot-analytics     ClusterIP   10.109.220.56   <none>        8080/TCP   5m17s
+service/iot-redis-headless   ClusterIP   None            <none>        6379/TCP   15m
+service/iot-redis-master     ClusterIP   10.109.42.24    <none>        6379/TCP   15m
+
+NAME                                                   REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%   2         5         2          2m33s
