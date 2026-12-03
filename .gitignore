@@ -1,0 +1,8 @@
+.DS_Store
+*.save
+*.swp
+*.tmp
+.env
+bin/
+__pycache__/
+.venv/
