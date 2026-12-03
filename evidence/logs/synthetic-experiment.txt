@@ -1,0 +1,37 @@
+=== SYNTHETIC DATA EXPERIMENT ===
+Random seed: 42
+Total events: 10000
+Warm-up events: 50
+Evaluated events: 9950
+Window size: 50
+Z-score threshold: 2.0
+
+=== CONFUSION MATRIX ===
+True Positive:  521
+True Negative:  9372
+False Positive: 57
+False Negative: 0
+
+=== ANOMALY DETECTION ===
+Accuracy:            99.43%
+Precision:           90.14%
+Recall:              100.00%
+F1-score:            94.81%
+False Positive Rate: 0.60%
+
+=== FORECAST QUALITY ===
+Error tolerance:     15.00%
+Evaluated forecasts: 9429
+Correct forecasts:   6045
+Forecast accuracy:   64.11%
+CPU MAPE:            6.31%
+RPS MAPE:            12.51%
+
+=== COMPUTATION PERFORMANCE ===
+Execution time: 12.755875ms
+Events/sec: 783952.49
+
+=== REQUIREMENTS CHECK ===
+Forecast accuracy > 70%: false
+Detection accuracy > 70%: true
+False positive rate < 10%: true
