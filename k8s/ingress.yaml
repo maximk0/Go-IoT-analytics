@@ -1,0 +1,38 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: iot-ingress
+  namespace: iot-analytics
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          - path: /ingest
+            pathType: Exact
+            backend:
+              service:
+                name: go-iot-analytics
+                port:
+                  number: 8080
+          - path: /analyze
+            pathType: Exact
+            backend:
+              service:
+                name: go-iot-analytics
+                port:
+                  number: 8080
+          - path: /metrics
+            pathType: Exact
+            backend:
+              service:
+                name: go-iot-analytics
+                port:
+                  number: 8080
+          - path: /health
+            pathType: Exact
+            backend:
+              service:
+                name: go-iot-analytics
+                port:
+                  number: 8080
