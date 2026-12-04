@@ -1,0 +1,24 @@
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%   2         5         2          27m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 11%/70%   2         5         2          28m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 61%/70%   2         5         2          29m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 62%/70%   2         5         2          30m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 63%/70%   2         5         2          31m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 62%/70%   2         5         2          32m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 46%/70%   2         5         2          33m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 2%/70%    2         5         2          34m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 2%/70%    2         5         2          36m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%    2         5         2          36m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 2%/70%    2         5         2          39m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%    2         5         2          41m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 2%/70%    2         5         2          46m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%    2         5         2          47m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 135%/70%   2         5         2          48m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 135%/70%   2         5         4          48m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 131%/70%   2         5         4          49m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 17%/70%    2         5         4          50m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%     2         5         4          51m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%     2         5         4          52m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%     2         5         3          52m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%     2         5         3          53m
+go-iot-analytics   Deployment/go-iot-analytics   cpu: 1%/70%     2         5         2          53m

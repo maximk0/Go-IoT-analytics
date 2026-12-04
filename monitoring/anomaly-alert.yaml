@@ -1,0 +1,17 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: iot-anomaly-alert
+  namespace: monitoring
+spec:
+  groups:
+    - name: iot.analytics
+      rules:
+        - alert: HighAnomalyRate
+          expr: sum(increase(iot_anomalies_total[1m])) > 5
+          labels:
+            severity: warning
+            application: go-iot-analytics
+          annotations:
+            summary: "High IoT anomaly rate"
+            description: "More than 5 anomalies detected per minute."
